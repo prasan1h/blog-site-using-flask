@@ -1,0 +1,45 @@
+{% include "header.html" %}
+
+<!-- Page Header-->
+<header
+  class="masthead"
+  style="background-image: url('../static/assets/img/about-bg.jpg')"
+>
+  <div class="container position-relative px-4 px-lg-5">
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+      <div class="col-md-10 col-lg-8 col-xl-7">
+        <div class="page-heading">
+          <h1>About Me</h1>
+          <span class="subheading">This is what I do.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- Main Content-->
+<main class="mb-4">
+  <div class="container px-4 px-lg-5">
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+      <div class="col-md-10 col-lg-8 col-xl-7">
+        <p>
+          Developed a full-stack blog platform using Flask framework with user authentication, role-based access control, and CRUD operations for blog posts and comments </p><p>
+          Implemented secure user authentication system with Flask-Login, password hashing using Werkzeug (PBKDF2-SHA256), and session management for registered users </p><p>
+          Integrated Flask-WTF for form handling and validation, ensuring robust input validation and CSRF protection </p><p>
+          Utilized Flask-Bootstrap for responsive UI design and Flask-CKEditor for rich text editing capabilities in blog posts </p><p>
+          Designed and managed relational database architecture using SQLAlchemy ORM with SQLite, establishing one-to-many relationships between Users, BlogPosts, and Comments tables </p><p>
+      
+          Built admin authorization system with custom decorators to restrict post creation, editing, and deletion privileges to administrator accounts only </p><p>
+          Integrated rich text editing capabilities using CKEditor for blog post content and comment submissions with form validation through WTForms </p><p>
+          Created responsive user interface with Bootstrap 5 framework and implemented dynamic navigation with scroll-triggered animations using vanilla JavaScript </p>
+        
+        <p>
+          Implemented Gravatar integration for automatic user profile images in the comment section based on registered email addresses </p><p>
+          Developed comprehensive form handling with server-side validation for user registration, login, post creation, and commenting features </p><p>
+          Applied security best practices including CSRF protection with Flask-WTF, admin-only decorators, and HTTP 403 error handling for unauthorized access attempts </p>
+        </p> 
+      </div>
+    </div>
+  </div>
+</main>
+
+{% include "footer.html" %}
